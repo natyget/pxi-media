@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>PXI posting plan</title>
+<style>
+:root{--ink:#111;--soft:#6b6b6b;--line:#e8e8e8;--bg:#fff;--card:#f7f7f7;--la:#FF5A1F;--mia:#0FA3A3;--dfw:#A523EF;--pxi:#111}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+main{max-width:640px;margin:0 auto;padding:28px 16px 64px}
+h1{font-size:28px;margin:0 0 4px}
+.sub{color:var(--soft);margin:0 0 18px;font-size:15px}
+.key{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.tag{display:inline-block;font-weight:700;font-size:13px;color:#fff;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.la{background:var(--la)}.mia{background:var(--mia)}.dfw{background:var(--dfw)}.pxi{background:var(--pxi)}
+h2{font-size:20px;margin:28px 0 10px}
+.day{border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.row{display:grid;grid-template-columns:78px 1fr auto;gap:10px;align-items:center;padding:11px 14px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.t{font-weight:800;font-size:17px}
+.w b{display:block;font-size:15.5px;margin-top:3px}
+.w small{color:var(--soft);font-size:13px}
+.st{font-size:13px;font-weight:700;border-radius:8px;padding:4px 8px;white-space:nowrap}
+.set{background:#E7F7EC;color:#16723A}
+.hold{background:#FFF1E0;color:#A35400}
+.make{background:#EEF0FF;color:#3B45B5}
+.test{outline:2px dashed #3B45B5;outline-offset:-2px;background:#FAFAFF}
+.grid{width:100%;border-collapse:collapse;font-size:15px}
+.grid td{border-top:1px solid var(--line);padding:10px 8px;vertical-align:top}
+.grid tr:first-child td{border-top:0}
+.grid td:first-child{width:90px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px}
+.box p{margin:6px 0}
+ul{margin:6px 0;padding-left:20px}li{margin:4px 0}
+.note{color:var(--soft);font-size:13.5px;margin-top:8px}
+</style></head><body><main>
+
+<h1>What posts when</h1>
+<p class="sub">All times are Dallas time. Updated Sat Dec 5, midnight.</p>
+<div class="key"><span class="tag la">LA</span><span class="tag mia">Miami</span><span class="tag dfw">Dallas</span><span class="tag pxi">PXI main</span></div>
+
+<h2>Sunday, Dec 6</h2>
+<div class="day">
+  <div class="row"><span class="t">8:30 AM</span><span class="w"><span class="tag mia">Miami</span><b>Things to do in Miami today</b><small>TikTok, Instagram, Facebook, YouTube</small></span><span class="st set">Set</span></div>
+  <div class="row"><span class="t">9:30 AM</span><span class="w"><span class="tag dfw">Dallas</span><b>Things to do in Dallas today</b><small>TikTok, Facebook, YouTube. Dallas's first post</small></span><span class="st set">Set</span></div>
+  <div class="row"><span class="t">12 PM</span><span class="w"><span class="tag pxi">PXI main</span><b>Nio's birthday story</b><small>TikTok, Instagram, Facebook, YouTube</small></span><span class="st set">Set</span></div>
+  <div class="row"><span class="t">1 PM</span><span class="w"><span class="tag la">LA</span><b>Things to do in LA today</b><small>TikTok, Instagram, Facebook, YouTube</small></span><span class="st set">Set</span></div>
+  <div class="row"><span class="t">6 PM</span><span class="w"><span class="tag dfw">Dallas</span><b>Here's what to do in Dallas this week</b><small>TikTok, Facebook, YouTube</small></span><span class="st set">Set</span></div>
+  <div class="row test"><span class="t">8 PM</span><span class="w"><span class="tag la">LA</span><b>Jenny's birthday story (album first)</b><small>TikTok. Test: does a story reach people on a city account?</small></span><span class="st set">Set</span></div>
+</div>
+
+<h2>Monday, Dec 7</h2>
+<div class="day">
+  <div class="row"><span class="t">8:30 AM</span><span class="w"><span class="tag mia">Miami</span><b>Things to do in Miami today</b><small>TikTok, Instagram, Facebook, YouTube</small></span><span class="st set">Set</span></div>
+  <div class="row"><span class="t">9:30 AM</span><span class="w"><span class="tag dfw">Dallas</span><b>Things to do in Dallas today</b><small>One pick dropped off our map. I swap it Sunday night</small></span><span class="st hold">On hold</span></div>
+  <div class="row test"><span class="t">12 PM</span><span class="w"><span class="tag pxi">PXI main</span><b>Jenny's birthday story (faster)</b><small>TikTok. Test: does faster beat Friday's slower one?</small></span><span class="st set">Set</span></div>
+  <div class="row"><span class="t">1 PM</span><span class="w"><span class="tag la">LA</span><b>Things to do in LA today</b><small>TikTok, Instagram, Facebook, YouTube</small></span><span class="st set">Set</span></div>
+  <div class="row"><span class="t">3:30 PM</span><span class="w"><span class="tag mia">Miami</span><b>Things to do in Miami tonight</b><small>TikTok, Instagram, Facebook, YouTube</small></span><span class="st make">Making it</span></div>
+  <div class="row"><span class="t">5 PM</span><span class="w"><span class="tag la">LA</span><b>Things to do in LA this week</b><small>TikTok, Instagram, Facebook, YouTube</small></span><span class="st set">Set</span></div>
+</div>
+
+<h2>Every day from Tuesday</h2>
+<div class="box">
+<table class="grid">
+  <tr><td><span class="tag mia">Miami</span></td><td><b>8:30 AM</b> today list<br><b>3:30 PM</b> tonight list</td></tr>
+  <tr><td><span class="tag dfw">Dallas</span></td><td><b>9:30 AM</b> today list<br><b>6 PM</b> on Thursday: this weekend<br><b>6 PM</b> on Sunday: this week</td></tr>
+  <tr><td><span class="tag pxi">PXI main</span></td><td><b>12 PM</b> a story or an app video</td></tr>
+  <tr><td><span class="tag la">LA</span></td><td><b>1 PM</b> today list<br><b>5 PM</b> tonight list<br>(Monday: this week. Thursday: this weekend)</td></tr>
+</table>
+<p class="note">Each one also goes to Instagram, Facebook and YouTube. Dallas has no Instagram yet.</p>
+</div>
+
+<h2>New things we test this week</h2>
+<div class="box">
+<p>Same look and the same words that already work. Only the angle changes, one test at a time.</p>
+<ul>
+  <li><b>Tuesday, Miami, 3:30 PM:</b> "Free things to do in Miami today". Everything in it free, checked.</li>
+  <li><b>Wednesday, LA, 5 PM:</b> "Date ideas in LA this week". Made for couples planning a night.</li>
+  <li><b>Sunday and Monday:</b> the two Jenny stories above.</li>
+</ul>
+<p class="note">A test wins if it beats that account's usual views. LA's usual is about 10,800, Miami's about 600.</p>
+</div>
+
+<h2>Staying safe from a shadow ban</h2>
+<div class="box">
+<ul>
+  <li>At most 3 TikToks a day on one account, 3 hours apart.</li>
+  <li>Dallas, and any new city, stays at 1 or 2 a day for its first two weeks.</li>
+  <li>Never the same video on two TikTok accounts, and no bursts after a quiet day.</li>
+</ul>
+</div>
+
+<h2>Waiting on you</h2>
+<div class="box">
+<ul>
+  <li>Dallas Instagram: waiting on the appeal.</li>
+  <li>4 more cities: Metricool needs the $45 plan ($20 more a month). Your call, Monday.</li>
+</ul>
+</div>
+
+</main></body></html>
