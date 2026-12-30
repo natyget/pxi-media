@@ -3,84 +3,60 @@
  "script": "go.sh",
  "jobs": [
   {
-   "name": "cA",
-   "args": "party.py c1 4,34 432 24 final/party tag=t-"
+   "name": "z00",
+   "args": "party.py c1 0-5 864 34 final/party"
   },
   {
-   "name": "cB",
-   "args": "party.py c1 40,84 432 24 final/party tag=t- screen=led-bio"
+   "name": "z01",
+   "args": "party.py c1 6-11 864 34 final/party"
   },
   {
-   "name": "cC",
-   "args": "party.py c1 84 432 24 final/party tag=u- screen=led-bio eye=3.4 aim=11.6 close=24"
+   "name": "z02",
+   "args": "party.py c1 12-17 864 34 final/party"
   },
   {
-   "name": "g0",
-   "args": "film.py wait 0-1 1080 60 final/hopA hold=1 hop=1.0"
+   "name": "z03",
+   "args": "party.py c1 18-23 864 34 final/party"
   },
   {
-   "name": "g1",
-   "args": "film.py wait 2-3 1080 60 final/hopA hold=1 hop=1.0"
+   "name": "z04",
+   "args": "party.py c1 24-29 864 34 final/party"
   },
   {
-   "name": "g2",
-   "args": "film.py wait 4-5 1080 60 final/hopA hold=1 hop=1.0"
+   "name": "z05",
+   "args": "party.py c1 30-35 864 34 final/party"
   },
   {
-   "name": "g3",
-   "args": "film.py wait 6-7 1080 60 final/hopA hold=1 hop=1.0"
+   "name": "z06",
+   "args": "party.py c1 36-41 864 34 final/party screen=led-bio"
   },
   {
-   "name": "g4",
-   "args": "film.py wait 8-9 1080 60 final/hopA hold=1 hop=1.0"
+   "name": "z07",
+   "args": "party.py c1 42-47 864 34 final/party screen=led-bio"
   },
   {
-   "name": "g5",
-   "args": "film.py wait 10-11 1080 60 final/hopA hold=1 hop=1.0"
+   "name": "z08",
+   "args": "party.py c1 48-53 864 34 final/party screen=led-bio"
   },
   {
-   "name": "h0",
-   "args": "film.py wait 0-1 1080 60 final/hopB hold=1 hop=1.0 dist=29 up=44 side=12"
+   "name": "z09",
+   "args": "party.py c1 54-59 864 34 final/party screen=led-bio"
   },
   {
-   "name": "h1",
-   "args": "film.py wait 2-3 1080 60 final/hopB hold=1 hop=1.0 dist=29 up=44 side=12"
+   "name": "z10",
+   "args": "party.py c1 60-65 864 34 final/party screen=led-bio"
   },
   {
-   "name": "h2",
-   "args": "film.py wait 4-5 1080 60 final/hopB hold=1 hop=1.0 dist=29 up=44 side=12"
+   "name": "z11",
+   "args": "party.py c1 66-71 864 34 final/party screen=led-bio"
   },
   {
-   "name": "h3",
-   "args": "film.py wait 6-7 1080 60 final/hopB hold=1 hop=1.0 dist=29 up=44 side=12"
+   "name": "z12",
+   "args": "party.py c1 72-77 864 34 final/party screen=led-bio"
   },
   {
-   "name": "h4",
-   "args": "film.py wait 8-9 1080 60 final/hopB hold=1 hop=1.0 dist=29 up=44 side=12"
-  },
-  {
-   "name": "h5",
-   "args": "film.py wait 10-11 1080 60 final/hopB hold=1 hop=1.0 dist=29 up=44 side=12"
-  },
-  {
-   "name": "k0",
-   "args": "film.py wait 60-62 1080 60 final/buzzB hold=1 dist=29 up=44 side=12"
-  },
-  {
-   "name": "k1",
-   "args": "film.py wait 63-65 1080 60 final/buzzB hold=1 dist=29 up=44 side=12"
-  },
-  {
-   "name": "k2",
-   "args": "film.py wait 66-68 1080 60 final/buzzB hold=1 dist=29 up=44 side=12"
-  },
-  {
-   "name": "k3",
-   "args": "film.py wait 69-71 1080 60 final/buzzB hold=1 dist=29 up=44 side=12"
-  },
-  {
-   "name": "k4",
-   "args": "film.py wait 72-73 1080 60 final/buzzB hold=1 dist=29 up=44 side=12"
+   "name": "z13",
+   "args": "party.py c1 78-84 864 34 final/party screen=led-bio"
   }
  ]
 }
