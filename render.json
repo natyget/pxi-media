@@ -3,20 +3,72 @@
  "script": "go.sh",
  "jobs": [
   {
-   "name": "hA",
-   "args": "film.py wait 3,8 540 24 final/party tag=hopA- hold=1 hop=1.0"
+   "name": "g0",
+   "args": "film.py wait 0-1 1080 60 final/hopA hold=1 hop=1.0"
   },
   {
-   "name": "hB",
-   "args": "film.py wait 0,4 432 24 final/party tag=hopB- hold=1 hop=1.0 dist=29 up=44 side=12"
+   "name": "g1",
+   "args": "film.py wait 2-3 1080 60 final/hopA hold=1 hop=1.0"
   },
   {
-   "name": "hC",
-   "args": "film.py wait 4 432 24 final/party tag=hopC- hold=1 hop=1.0 dist=25 up=30 side=-16 open=1.2"
+   "name": "g2",
+   "args": "film.py wait 4-5 1080 60 final/hopA hold=1 hop=1.0"
   },
   {
-   "name": "hD",
-   "args": "film.py wait 66 432 24 final/party tag=buzzB- hold=1 dist=29 up=44 side=12"
+   "name": "g3",
+   "args": "film.py wait 6-7 1080 60 final/hopA hold=1 hop=1.0"
+  },
+  {
+   "name": "g4",
+   "args": "film.py wait 8-9 1080 60 final/hopA hold=1 hop=1.0"
+  },
+  {
+   "name": "g5",
+   "args": "film.py wait 10-11 1080 60 final/hopA hold=1 hop=1.0"
+  },
+  {
+   "name": "h0",
+   "args": "film.py wait 0-1 1080 60 final/hopB hold=1 hop=1.0 dist=29 up=44 side=12"
+  },
+  {
+   "name": "h1",
+   "args": "film.py wait 2-3 1080 60 final/hopB hold=1 hop=1.0 dist=29 up=44 side=12"
+  },
+  {
+   "name": "h2",
+   "args": "film.py wait 4-5 1080 60 final/hopB hold=1 hop=1.0 dist=29 up=44 side=12"
+  },
+  {
+   "name": "h3",
+   "args": "film.py wait 6-7 1080 60 final/hopB hold=1 hop=1.0 dist=29 up=44 side=12"
+  },
+  {
+   "name": "h4",
+   "args": "film.py wait 8-9 1080 60 final/hopB hold=1 hop=1.0 dist=29 up=44 side=12"
+  },
+  {
+   "name": "h5",
+   "args": "film.py wait 10-11 1080 60 final/hopB hold=1 hop=1.0 dist=29 up=44 side=12"
+  },
+  {
+   "name": "k0",
+   "args": "film.py wait 60-62 1080 60 final/buzzB hold=1 dist=29 up=44 side=12"
+  },
+  {
+   "name": "k1",
+   "args": "film.py wait 63-65 1080 60 final/buzzB hold=1 dist=29 up=44 side=12"
+  },
+  {
+   "name": "k2",
+   "args": "film.py wait 66-68 1080 60 final/buzzB hold=1 dist=29 up=44 side=12"
+  },
+  {
+   "name": "k3",
+   "args": "film.py wait 69-71 1080 60 final/buzzB hold=1 dist=29 up=44 side=12"
+  },
+  {
+   "name": "k4",
+   "args": "film.py wait 72-73 1080 60 final/buzzB hold=1 dist=29 up=44 side=12"
   }
  ]
 }
