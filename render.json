@@ -3,36 +3,68 @@
  "script": "go.sh",
  "jobs": [
   {
-   "name": "o-a",
-   "args": "film.py pour 0,12 432 24 final/pour2 warp=1"
+   "name": "f00",
+   "args": "party.py b3 18-23 864 34 final/party + party.py a2 12-17 864 34 final/party"
   },
   {
-   "name": "o-b",
-   "args": "film.py pour 24,33 432 24 final/pour2 warp=1"
+   "name": "f01",
+   "args": "party.py b3 12-17 864 34 final/party + party.py a2 6-11 864 34 final/party"
   },
   {
-   "name": "o-c",
-   "args": "film.py pour 40,45 432 24 final/pour2 warp=1"
+   "name": "f02",
+   "args": "party.py b3 6-11 864 34 final/party + party.py a2 0-5 864 34 final/party"
   },
   {
-   "name": "o-d",
-   "args": "film.py pour 50 432 24 final/pour2 warp=1"
+   "name": "f03",
+   "args": "party.py b3 0-5 864 34 final/party + party.py a1 24-29 864 34 final/party"
   },
   {
-   "name": "a2-a",
-   "args": "party.py a2 3,20 432 24 final/party"
+   "name": "f04",
+   "args": "party.py b2 24-29 864 34 final/party + party.py a1 18-23 864 34 final/party"
   },
   {
-   "name": "b3-a",
-   "args": "party.py b3 0,8 432 24 final/party"
+   "name": "f05",
+   "args": "party.py b2 18-23 864 34 final/party + party.py a1 12-17 864 34 final/party"
   },
   {
-   "name": "b3-b",
-   "args": "party.py b3 15,22 432 24 final/party"
+   "name": "f06",
+   "args": "party.py b2 12-17 864 34 final/party + party.py a1 6-11 864 34 final/party"
   },
   {
-   "name": "b2-a",
-   "args": "party.py b2 10,28 432 24 final/party"
+   "name": "f07",
+   "args": "party.py b2 6-11 864 34 final/party + party.py a1 0-5 864 34 final/party"
+  },
+  {
+   "name": "f08",
+   "args": "party.py b2 0-5 864 34 final/party + film.py pour 44-47 864 64 final/pour2 warp=1 + film.py pour 12-15 864 64 final/pour2 warp=1"
+  },
+  {
+   "name": "f09",
+   "args": "party.py b1 30-35 864 34 final/party + film.py pour 40-43 864 64 final/pour2 warp=1 + film.py pour 8-11 864 64 final/pour2 warp=1"
+  },
+  {
+   "name": "f10",
+   "args": "party.py b1 24-29 864 34 final/party + film.py pour 36-39 864 64 final/pour2 warp=1 + film.py pour 4-7 864 64 final/pour2 warp=1"
+  },
+  {
+   "name": "f11",
+   "args": "party.py b1 18-23 864 34 final/party + film.py pour 32-35 864 64 final/pour2 warp=1 + film.py pour 0-3 864 64 final/pour2 warp=1"
+  },
+  {
+   "name": "f12",
+   "args": "party.py b1 12-17 864 34 final/party + film.py pour 28-31 864 64 final/pour2 warp=1 + film.py pour 48-50 864 64 final/pour2 warp=1"
+  },
+  {
+   "name": "f13",
+   "args": "party.py b1 6-11 864 34 final/party + film.py pour 24-27 864 64 final/pour2 warp=1 + party.py a2 24-26 864 34 final/party"
+  },
+  {
+   "name": "f14",
+   "args": "party.py b1 0-5 864 34 final/party + film.py pour 20-23 864 64 final/pour2 warp=1"
+  },
+  {
+   "name": "f15",
+   "args": "party.py a2 18-23 864 34 final/party + film.py pour 16-19 864 64 final/pour2 warp=1"
   }
  ]
 }
