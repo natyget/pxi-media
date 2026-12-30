@@ -1,0 +1,58 @@
+# Draws the pictures of our films on GitHub's machines (the Mac has too little memory for it).
+# render.json: {"pack": "<draft release that holds pack.tgz>", "jobs": [{"name": "...", "args": "SHOT FRAMES WIDTH SAMPLES FOLDER key=value ..."}]}
+name: Draw pictures
+on:
+  push:
+    branches: [render]
+    paths: [render.json]
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      jobs: ${{ steps.read.outputs.jobs }}
+      pack: ${{ steps.read.outputs.pack }}
+      script: ${{ steps.read.outputs.script }}
+    steps:
+      - id: read
+        run: |
+          curl -fsSL "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/render.json" -o r.json
+          { echo "jobs=$(jq -c .jobs r.json)"; echo "pack=$(jq -r .pack r.json)"; echo "script=$(jq -r .script r.json)"; } >> "$GITHUB_OUTPUT"
+  draw:
+    needs: plan
+    name: ${{ matrix.job.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        job: ${{ fromJson(needs.plan.outputs.jobs) }}
+    steps:
+      - name: Blender and the scene
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PACK: ${{ needs.plan.outputs.pack }}
+        run: |
+          mkdir -p b w
+          (curl -fsSL https://download.blender.org/release/Blender5.2/blender-5.2.6-linux-x64.tar.xz | tar xJ -C b --strip-components 1) &
+          B=$!
+          (sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends libxxf86vm1 libxfixes3 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxrender1 libgomp1) > apt.log 2>&1 || tail -5 apt.log
+          gh release download "$PACK" -R "$GITHUB_REPOSITORY" -p pack.tgz -D .
+          tar xzf pack.tgz -C w
+          wait $B
+          b/blender --version | head -1; nproc
+      - name: Draw
+        env:
+          ARGS: ${{ matrix.job.args }}
+          SCRIPT: ${{ needs.plan.outputs.script }}
+        run: |
+          cd w && ../b/blender -b --python-exit-code 1 --python "$SCRIPT" -- $ARGS 2>&1 | grep --line-buffered -v -E '^(Fra:|Saved|  Mem|$)' | grep --line-buffered -E 'PICTURE|PINS|rror|Traceback|File|line|memory' ; test "${PIPESTATUS[0]}" = 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.job.name }}
+          path: w/final
+          retention-days: 2
+          compression-level: 0

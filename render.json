@@ -1,0 +1,90 @@
+{
+ "pack": "film-pins",
+ "script": "film.py",
+ "jobs": [
+  {
+   "name": "pour-a",
+   "args": "pour 84,86,88,90 864 40 final/pour"
+  },
+  {
+   "name": "pour-b",
+   "args": "pour 92,94,96 864 40 final/pour"
+  },
+  {
+   "name": "pour-still",
+   "args": "pour 97 1240 96 final/pour tag=still- hold=1"
+  },
+  {
+   "name": "wait-still",
+   "args": "wait 0 1240 96 final/wait tag=still- hold=1"
+  },
+  {
+   "name": "left-0",
+   "args": "left 0,6,12,18,24 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13"
+  },
+  {
+   "name": "left-1",
+   "args": "left 30,36,42,48,54 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13"
+  },
+  {
+   "name": "left-2",
+   "args": "left 60,66,72,78,84 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13"
+  },
+  {
+   "name": "left-3",
+   "args": "left 90,96,102,108,114 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13"
+  },
+  {
+   "name": "left-4",
+   "args": "left 120,126,132,138,144 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13"
+  },
+  {
+   "name": "left-5",
+   "args": "left 150,156,162,168 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13"
+  },
+  {
+   "name": "word-0",
+   "args": "word 0,4,8,12,16 864 40 final/word"
+  },
+  {
+   "name": "word-1",
+   "args": "word 20,24,28,32,36 864 40 final/word"
+  },
+  {
+   "name": "word-2",
+   "args": "word 40,44,48,52,56 864 40 final/word"
+  },
+  {
+   "name": "word-3",
+   "args": "word 60,64,68,72,76,80 864 40 final/word"
+  },
+  {
+   "name": "ring-0",
+   "args": "wait 60,61,62,63,64,65 864 40 final/wait tag=still- hold=1"
+  },
+  {
+   "name": "ring-1",
+   "args": "wait 66,67,68,69,70 864 40 final/wait tag=still- hold=1"
+  },
+  {
+   "name": "ring-2",
+   "args": "wait 71,72,73,74,75 864 40 final/wait tag=still- hold=1"
+  },
+  {
+   "name": "tremble-0",
+   "args": "wait 20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39 1240 40 final/wait hold=1 border=auto"
+  },
+  {
+   "name": "tremble-1",
+   "args": "wait 40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59 1240 40 final/wait hold=1 border=auto"
+  },
+  {
+   "name": "hop-0",
+   "args": "left 46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71 864 40 final/left-pin border=auto mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13"
+  },
+  {
+   "name": "hop-1",
+   "args": "left 72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97 864 40 final/left-pin border=auto mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13"
+  }
+ ]
+}
