@@ -3,12 +3,68 @@
  "script": "film.py",
  "jobs": [
   {
-   "name": "word-20",
-   "args": "word 20 864 40 final/word"
+   "name": "odd-00",
+   "args": "pour 1,33,65 864 40 final/pour"
   },
   {
-   "name": "word-24",
-   "args": "word 24 864 40 final/word"
+   "name": "odd-01",
+   "args": "pour 3,35,67 864 40 final/pour"
+  },
+  {
+   "name": "odd-02",
+   "args": "pour 5,37,69 864 40 final/pour"
+  },
+  {
+   "name": "odd-03",
+   "args": "pour 7,39,71 864 40 final/pour"
+  },
+  {
+   "name": "odd-04",
+   "args": "pour 9,41,73 864 40 final/pour"
+  },
+  {
+   "name": "odd-05",
+   "args": "pour 11,43,75 864 40 final/pour"
+  },
+  {
+   "name": "odd-06",
+   "args": "pour 13,45,77 864 40 final/pour"
+  },
+  {
+   "name": "odd-07",
+   "args": "pour 15,47,79 864 40 final/pour"
+  },
+  {
+   "name": "odd-08",
+   "args": "pour 17,49,81 864 40 final/pour"
+  },
+  {
+   "name": "odd-09",
+   "args": "pour 19,51,83 864 40 final/pour"
+  },
+  {
+   "name": "odd-10",
+   "args": "pour 21,53,85 864 40 final/pour"
+  },
+  {
+   "name": "odd-11",
+   "args": "pour 23,55,87 864 40 final/pour"
+  },
+  {
+   "name": "odd-12",
+   "args": "pour 25,57,89 864 40 final/pour"
+  },
+  {
+   "name": "odd-13",
+   "args": "pour 27,59,91 864 40 final/pour"
+  },
+  {
+   "name": "odd-14",
+   "args": "pour 29,61,93 864 40 final/pour"
+  },
+  {
+   "name": "odd-15",
+   "args": "pour 31,63,95 864 40 final/pour"
   }
  ]
 }
