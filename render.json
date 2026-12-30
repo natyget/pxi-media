@@ -3,60 +3,44 @@
  "script": "go.sh",
  "jobs": [
   {
-   "name": "z00",
-   "args": "party.py c1 0-5 864 34 final/party"
+   "name": "s0",
+   "args": "party.py b1 12-13 864 34 final/party"
   },
   {
-   "name": "z01",
-   "args": "party.py c1 6-11 864 34 final/party"
+   "name": "s1",
+   "args": "party.py b1 14-15 864 34 final/party"
   },
   {
-   "name": "z02",
-   "args": "party.py c1 12-17 864 34 final/party"
+   "name": "s2",
+   "args": "party.py b1 16-17 864 34 final/party"
   },
   {
-   "name": "z03",
-   "args": "party.py c1 18-23 864 34 final/party"
+   "name": "s3",
+   "args": "film.py pour 28-28 864 64 final/pour2 warp=1"
   },
   {
-   "name": "z04",
-   "args": "party.py c1 24-29 864 34 final/party"
+   "name": "s4",
+   "args": "film.py pour 29-29 864 64 final/pour2 warp=1"
   },
   {
-   "name": "z05",
-   "args": "party.py c1 30-35 864 34 final/party"
+   "name": "s5",
+   "args": "film.py pour 30-30 864 64 final/pour2 warp=1"
   },
   {
-   "name": "z06",
-   "args": "party.py c1 36-41 864 34 final/party screen=led-bio"
+   "name": "s6",
+   "args": "film.py pour 31-31 864 64 final/pour2 warp=1"
   },
   {
-   "name": "z07",
-   "args": "party.py c1 42-47 864 34 final/party screen=led-bio"
+   "name": "s7",
+   "args": "film.py pour 48-48 864 64 final/pour2 warp=1"
   },
   {
-   "name": "z08",
-   "args": "party.py c1 48-53 864 34 final/party screen=led-bio"
+   "name": "s8",
+   "args": "film.py pour 49-49 864 64 final/pour2 warp=1"
   },
   {
-   "name": "z09",
-   "args": "party.py c1 54-59 864 34 final/party screen=led-bio"
-  },
-  {
-   "name": "z10",
-   "args": "party.py c1 60-65 864 34 final/party screen=led-bio"
-  },
-  {
-   "name": "z11",
-   "args": "party.py c1 66-71 864 34 final/party screen=led-bio"
-  },
-  {
-   "name": "z12",
-   "args": "party.py c1 72-77 864 34 final/party screen=led-bio"
-  },
-  {
-   "name": "z13",
-   "args": "party.py c1 78-84 864 34 final/party screen=led-bio"
+   "name": "s9",
+   "args": "film.py pour 50-50 864 64 final/pour2 warp=1"
   }
  ]
 }
