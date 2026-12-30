@@ -1,26 +1,18 @@
 {
- "pack": "film-shoes",
- "script": "gh.sh",
+ "pack": "film-pins",
+ "script": "film.py",
  "jobs": [
   {
-   "name": "shoes-1-47",
-   "args": "1 47"
+   "name": "far-a",
+   "args": "left 0 864 40 final/far mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14 tag=a-"
   },
   {
-   "name": "shoes-2-47",
-   "args": "2 47"
+   "name": "far-b",
+   "args": "left 0 864 40 final/far mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.07 tag=b-"
   },
   {
-   "name": "shoes-3-112",
-   "args": "3 112"
-  },
-  {
-   "name": "shoes-4-70",
-   "args": "4 70"
-  },
-  {
-   "name": "shoes-5-40",
-   "args": "5 40"
+   "name": "far-c",
+   "args": "left 0 864 40 final/far mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.10 glow=4 tag=c-"
   }
  ]
 }
