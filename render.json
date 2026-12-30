@@ -4,31 +4,51 @@
  "jobs": [
   {
    "name": "a1-a",
-   "args": "a1 2,29 432 24 final/party"
+   "args": "a1 6 432 24 final/party"
   },
   {
    "name": "a1-b",
-   "args": "a1 14 432 24 final/party"
+   "args": "a1 29 432 24 final/party"
   },
   {
    "name": "a2-a",
-   "args": "a2 3,27 432 24 final/party"
+   "args": "a2 4 432 24 final/party"
+  },
+  {
+   "name": "a2-b",
+   "args": "a2 22 432 24 final/party"
   },
   {
    "name": "b1-a",
-   "args": "b1 0,6 432 24 final/party"
+   "args": "b1 2 432 24 final/party"
   },
   {
    "name": "b1-b",
-   "args": "b1 14,32 432 24 final/party"
+   "args": "b1 9 432 24 final/party"
+  },
+  {
+   "name": "b1-c",
+   "args": "b1 33 432 24 final/party"
+  },
+  {
+   "name": "b3-a",
+   "args": "b3 3 432 24 final/party"
+  },
+  {
+   "name": "b3-b",
+   "args": "b3 18 432 24 final/party"
   },
   {
    "name": "b2-a",
-   "args": "b2 6,20 432 24 final/party"
+   "args": "b2 3 432 24 final/party"
   },
   {
    "name": "b2-b",
-   "args": "b2 27,32 432 24 final/party"
+   "args": "b2 17 432 24 final/party"
+  },
+  {
+   "name": "b2-c",
+   "args": "b2 26 432 24 final/party"
   }
  ]
 }
