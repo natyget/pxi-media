@@ -1,86 +1,130 @@
 {
- "pack": "film-pins",
- "script": "film.py",
+ "pack": "film-shoes",
+ "script": "gh.sh",
  "jobs": [
   {
-   "name": "pile-00",
-   "args": "left 0,6 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "try-4",
+   "args": "4 70"
   },
   {
-   "name": "pile-01",
-   "args": "left 12,18 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "try-5",
+   "args": "5 40"
   },
   {
-   "name": "pile-02",
-   "args": "left 24,30 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s1-00",
+   "args": "1 0-9"
   },
   {
-   "name": "pile-03",
-   "args": "left 36,42 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s1-01",
+   "args": "1 10-19"
   },
   {
-   "name": "pile-04",
-   "args": "left 48,54 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s1-02",
+   "args": "1 20-29"
   },
   {
-   "name": "pile-05",
-   "args": "left 60,66 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s1-03",
+   "args": "1 30-39"
   },
   {
-   "name": "pile-06",
-   "args": "left 72,78 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s1-04",
+   "args": "1 40-49"
   },
   {
-   "name": "pile-07",
-   "args": "left 84,90 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s1-05",
+   "args": "1 50-59"
   },
   {
-   "name": "pile-08",
-   "args": "left 96,102 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s1-06",
+   "args": "1 60-69"
   },
   {
-   "name": "pile-09",
-   "args": "left 108,114 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s1-07",
+   "args": "1 70-70"
   },
   {
-   "name": "pile-10",
-   "args": "left 120,126 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s2-00",
+   "args": "2 0-23"
   },
   {
-   "name": "pile-11",
-   "args": "left 132,138 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s2-01",
+   "args": "2 24-47"
   },
   {
-   "name": "pile-12",
-   "args": "left 144,150 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s2-02",
+   "args": "2 48-71"
   },
   {
-   "name": "pile-13",
-   "args": "left 156,162 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s2-03",
+   "args": "2 72-95"
   },
   {
-   "name": "pile-14",
-   "args": "left 168 864 40 final/left mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s2-04",
+   "args": "2 96-119"
   },
   {
-   "name": "pin-0",
-   "args": "left 46,47,48,49,50,51,52,53,54,55,56 864 40 final/left-pin border=auto mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s3-00",
+   "args": "3 0-8"
   },
   {
-   "name": "pin-1",
-   "args": "left 57,58,59,60,61,62,63,64,65,66,67 864 40 final/left-pin border=auto mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s3-01",
+   "args": "3 9-17"
   },
   {
-   "name": "pin-2",
-   "args": "left 68,69,70,71,72,73,74,75,76,77,78 864 40 final/left-pin border=auto mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s3-02",
+   "args": "3 18-26"
   },
   {
-   "name": "pin-3",
-   "args": "left 79,80,81,82,83,84,85,86,87,88,89 864 40 final/left-pin border=auto mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s3-03",
+   "args": "3 27-35"
   },
   {
-   "name": "pin-4",
-   "args": "left 90,91,92,93,94,95,96,97 864 40 final/left-pin border=auto mm=25 down=31.5 cx=15.2 cy=-40.5 cz=13 open=.14"
+   "name": "s3-04",
+   "args": "3 36-44"
+  },
+  {
+   "name": "s3-05",
+   "args": "3 45-53"
+  },
+  {
+   "name": "s3-06",
+   "args": "3 54-62"
+  },
+  {
+   "name": "s3-07",
+   "args": "3 63-71"
+  },
+  {
+   "name": "s3-08",
+   "args": "3 72-80"
+  },
+  {
+   "name": "s3-09",
+   "args": "3 81-89"
+  },
+  {
+   "name": "s3-10",
+   "args": "3 90-98"
+  },
+  {
+   "name": "s3-11",
+   "args": "3 99-107"
+  },
+  {
+   "name": "s3-12",
+   "args": "3 108-116"
+  },
+  {
+   "name": "s3-13",
+   "args": "3 117-125"
+  },
+  {
+   "name": "s3-14",
+   "args": "3 126-134"
+  },
+  {
+   "name": "s3-15",
+   "args": "3 135-141"
   }
  ]
 }
