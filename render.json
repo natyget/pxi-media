@@ -1,54 +1,34 @@
 {
- "pack": "film-shoes",
- "script": "gh.sh",
+ "pack": "film-party",
+ "script": "party.py",
  "jobs": [
   {
-   "name": "s4-00",
-   "args": "4 0-18"
+   "name": "a1-a",
+   "args": "a1 2,29 432 24 final/party"
   },
   {
-   "name": "s4-01",
-   "args": "4 19-37"
+   "name": "a1-b",
+   "args": "a1 14 432 24 final/party"
   },
   {
-   "name": "s4-02",
-   "args": "4 38-56"
+   "name": "a2-a",
+   "args": "a2 3,27 432 24 final/party"
   },
   {
-   "name": "s4-03",
-   "args": "4 57-75"
+   "name": "b1-a",
+   "args": "b1 0,6 432 24 final/party"
   },
   {
-   "name": "s4-04",
-   "args": "4 76-94"
+   "name": "b1-b",
+   "args": "b1 14,32 432 24 final/party"
   },
   {
-   "name": "s4-05",
-   "args": "4 95-113"
+   "name": "b2-a",
+   "args": "b2 6,20 432 24 final/party"
   },
   {
-   "name": "s4-06",
-   "args": "4 114-132"
-  },
-  {
-   "name": "s4-07",
-   "args": "4 133-145"
-  },
-  {
-   "name": "s5-00",
-   "args": "5 0-17"
-  },
-  {
-   "name": "s5-01",
-   "args": "5 18-35"
-  },
-  {
-   "name": "s5-02",
-   "args": "5 36-53"
-  },
-  {
-   "name": "s5-03",
-   "args": "5 54-69"
+   "name": "b2-b",
+   "args": "b2 27,32 432 24 final/party"
   }
  ]
 }
