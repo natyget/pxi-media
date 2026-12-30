@@ -27,8 +27,10 @@ jobs:
           PACK: ${{ steps.read.outputs.pack }}
         continue-on-error: true
         run: |
-          gh release view "$PACK" -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' | grep -qx blender.tar.xz && exit 0
-          curl -fsSL --retry 3 --retry-delay 3 --retry-all-errors -o blender.tar.xz "$BLENDER" && gh release upload "$PACK" blender.tar.xz -R "$GITHUB_REPOSITORY"
+          gh release view tools -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' 2>/dev/null | grep -qx blender.tar.xz && exit 0
+          gh release download film-pins -R "$GITHUB_REPOSITORY" -p blender.tar.xz -D . || curl -fsSL --retry 3 --retry-delay 3 --retry-all-errors -o blender.tar.xz "$BLENDER"
+          gh release view tools -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create tools --draft -R "$GITHUB_REPOSITORY" --title "Tools for drawing films" --notes "Blender for Linux, as it is on blender.org (GPL)"
+          gh release upload tools blender.tar.xz -R "$GITHUB_REPOSITORY"
   draw:
     needs: plan
     name: ${{ matrix.job.name }}
@@ -46,7 +48,7 @@ jobs:
           PACK: ${{ needs.plan.outputs.pack }}
         run: |
           mkdir -p b w
-          (gh release download "$PACK" -R "$GITHUB_REPOSITORY" -p blender.tar.xz -D . || curl -fsSL --retry 6 --retry-delay 5 --retry-all-errors -o blender.tar.xz "$BLENDER"; tar xJf blender.tar.xz -C b --strip-components 1) &
+          (gh release download tools -R "$GITHUB_REPOSITORY" -p blender.tar.xz -D . || curl -fsSL --retry 6 --retry-delay 5 --retry-all-errors -o blender.tar.xz "$BLENDER"; tar xJf blender.tar.xz -C b --strip-components 1) &
           B=$!
           (sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends libxxf86vm1 libxfixes3 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxrender1 libgomp1) > apt.log 2>&1 || tail -5 apt.log
           gh release download "$PACK" -R "$GITHUB_REPOSITORY" -p pack.tgz -D .
@@ -58,7 +60,9 @@ jobs:
           ARGS: ${{ matrix.job.args }}
           SCRIPT: ${{ needs.plan.outputs.script }}
         run: |
-          cd w && ../b/blender -b --python-exit-code 1 --python "$SCRIPT" -- $ARGS 2>&1 | grep --line-buffered -v -E '^(Fra:|Saved|  Mem|$)' | grep --line-buffered -E 'PICTURE|PINS|rror|Traceback|File|line|memory' ; test "${PIPESTATUS[0]}" = 0
+          cd w
+          if [[ "$SCRIPT" == *.sh ]]; then bash "$SCRIPT" $ARGS; exit; fi
+          ../b/blender -b --python-exit-code 1 --python "$SCRIPT" -- $ARGS 2>&1 | grep --line-buffered -v -E '^(Fra:|Saved|  Mem|$)' | grep --line-buffered -E 'PICTURE|PINS|rror|Traceback|File|line|memory' ; test "${PIPESTATUS[0]}" = 0
       - uses: actions/upload-artifact@v4
         if: always()
         with:
