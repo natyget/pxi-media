@@ -3,28 +3,12 @@
  "script": "film.py",
  "jobs": [
   {
-   "name": "pour-92",
-   "args": "pour 92 864 40 final/pour"
-  },
-  {
-   "name": "pour-94",
-   "args": "pour 94 864 40 final/pour"
-  },
-  {
-   "name": "pour-96",
-   "args": "pour 96 864 40 final/pour"
-  },
-  {
    "name": "word-20",
-   "args": "word 20,24 864 40 final/word"
+   "args": "word 20 864 40 final/word"
   },
   {
-   "name": "word-28",
-   "args": "word 28,32 864 40 final/word"
-  },
-  {
-   "name": "word-36",
-   "args": "word 36 864 40 final/word"
+   "name": "word-24",
+   "args": "word 24 864 40 final/word"
   }
  ]
 }
