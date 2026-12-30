@@ -3,6 +3,18 @@
  "script": "go.sh",
  "jobs": [
   {
+   "name": "cA",
+   "args": "party.py c1 4,34 432 24 final/party tag=t-"
+  },
+  {
+   "name": "cB",
+   "args": "party.py c1 40,84 432 24 final/party tag=t- screen=led-bio"
+  },
+  {
+   "name": "cC",
+   "args": "party.py c1 84 432 24 final/party tag=u- screen=led-bio eye=3.4 aim=11.6 close=24"
+  },
+  {
    "name": "g0",
    "args": "film.py wait 0-1 1080 60 final/hopA hold=1 hop=1.0"
   },
