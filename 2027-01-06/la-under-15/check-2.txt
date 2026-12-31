@@ -1,0 +1,50 @@
+2027-01-06/la-under-15   made 2026-12-31 17:23, drawn in 20 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 80 s, voice 1.00 x
+
+ok   age limits: stop 1 (21+) shown on screen
+ok   stop 1: day, time and price agree with the listing
+LOOK stop 2: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 3: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 4: no listing with this id in data/, so its facts rest on the proof alone
+ok   length 14.00 s (11 to 15)
+ok   loudness -14.2 LUFS (about -14)
+ok   true peak -2.3 dB (under -1.5)
+ok   voice over the sounds, line by line: [9.2, 10.7, 11.8, 10.7, 13.6, 15.4] dB
+ok   1080x1920, 30/1, 420 pictures, h264 10.0 Mbit/s, 17.5 MB
+ok   flashes: 0.0 % of the picture in the worst second, at 12.3 s (under 25)
+ok   first poster lies at 0.45 s (by 1.0)
+ok   longest time without anything new in the first five seconds: 0.89 s (1.34 to 2.23 s, aim 1.2)
+ok   stop 1: poster 66.1 % wide (66 to 80), words 120 px (100), facts 66 px (56), words stand 1.4 s
+ok   stop 2: poster 79.6 % wide (66 to 80), words 124 px (100), facts 68 px (56), words stand 2.2 s
+ok   stop 3: poster 79.6 % wide (66 to 80), words 114 px (100), facts 68 px (56), words stand 1.9 s
+ok   stop 4: poster 79.6 % wide (66 to 80), words 108 px (100), facts 68 px (56), words stand 2.0 s
+ok   hook 136 px, end 136 px
+ok   words outside the free area: none
+ok   map: 18 places, 0 tiles missing, 0 pictures late
+ok   nearly black pictures: none
+LOOK words heard (a machine listening here): different: fifteen dollars -> $15
+
+What is said, and when
+ 0.06 to  3.71  Broke since Christmas? LA, under fifteen dollars.
+ 3.84 to  5.49  Free rock bands at El Cid.
+ 5.62 to  8.00  People pitching you their best friend's music.
+ 8.13 to 10.19  A night of rare Bowie films.
+10.32 to 12.43  Comedians selling you their favorite book.
+12.56 to 13.38  Search Pixie.
+
+Where each fact stands
+1. free rock, Silver Lake | Wednesday 7 PM, $0, 21+
+   https://partiful.com/e/KADuKFc6PvYVvyCISXcz
+   "rocknite.la @ El Cid!! | Free and 21+ | 4212 W Sunset Blvd | "startDate":"2027-01-06T19:00:00-08:00""  (looked at 2026-12-31 02:35 Dallas)
+2. pitch an artist, Mar Vista | Thursday 6 PM, $7.18
+   https://www.eventbrite.com/e/la-girls-who-rock-x-pitch-a-friend-present-pitch-an-artist-tickets-2007699475176
+   "Your friend's sales pitch | PITCH AN ARTIST | Saba Coffee Shop | "startDate":"2027-01-07T18:00:00-08:00" | "lowPrice":"7.18""  (looked at 2026-12-31 02:35 Dallas)
+3. Bowie mix tape, Los Feliz | Saturday 7 PM, $14.64
+   https://www.eventbrite.com/e/exp-tv-presents-the-david-bowie-mix-tape-an-evening-of-rare-film-video-tickets-2007054275366
+   "THE DAVID BOWIE MIX TAPE | captured on rare film and video | Philosophical Research Society | "startDate":"2027-01-09T19:00:00-08:00" | "lowPrice":"14.64""  (looked at 2026-12-31 02:35 Dallas)
+4. Five-Star Reads, Glendale | Sunday 7 PM, $12.32
+   https://www.eventbrite.com/e/five-star-reads-show-tickets-2005171886089
+   "Five-Star Reads Show | comedians pitch you their favorite books | The Glendale Room | "startDate":"2027-01-10T19:00:00-08:00" | "lowPrice":"12.32""  (looked at 2026-12-31 02:35 Dallas)
+
+Fresh reader (Gemini Flash, mute.jpg only):
+1. A list of four cheap LA events under  this week (free rock in Silver Lake, "Pitch an Artist" in Mar Vista, Bowie mix tape in Los Feliz, Five-Star Reads comedy in Glendale), ending with a plug for a free app called PXI.
+2. Around 2s–3s. The hook ("broke since Christmas?") freezes for almost 4 seconds while three flyers pile up with no explanation or movement beyond stacking cards. Also, the "Bowie mix tape" header dims out at 8s and 10s, and "search PXI" at 13s never shows what the app actually looks like or does.

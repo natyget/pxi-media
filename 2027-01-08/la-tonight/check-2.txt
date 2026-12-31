@@ -1,0 +1,50 @@
+2027-01-08/la-tonight   made 2026-12-31 17:32, drawn in 20 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 87 s, voice 1.10 x
+
+ok   age limits: stop 3 (18+) shown on screen
+LOOK stop 1: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 2: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 3: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 4: no listing with this id in data/, so its facts rest on the proof alone
+ok   length 14.47 s (11 to 15)
+ok   loudness -14.1 LUFS (about -14)
+ok   true peak -2.2 dB (under -1.5)
+ok   voice over the sounds, line by line: [11.8, 8.2, 11.7, 10.2, 11.1, 17.6] dB
+ok   1080x1920, 30/1, 434 pictures, h264 9.8 Mbit/s, 17.7 MB
+ok   flashes: 0.0 % of the picture in the worst second, at 10.5 s (under 25)
+ok   first poster lies at 0.45 s (by 1.0)
+ok   longest time without anything new in the first five seconds: 1.10 s (3.90 to 5.00 s, aim 1.2)
+ok   stop 1: poster 79.6 % wide (66 to 80), words 130 px (100), facts 59 px (56), words stand 2.7 s
+ok   stop 2: poster 79.6 % wide (66 to 80), words 132 px (100), facts 68 px (56), words stand 2.1 s
+ok   stop 3: poster 79.6 % wide (66 to 80), words 103 px (100), facts 67 px (56), words stand 2.1 s
+ok   stop 4: poster 70 % wide (66 to 80), words 124 px (100), facts 68 px (56), words stand 1.8 s
+ok   hook 136 px, end 136 px
+ok   words outside the free area: none
+ok   map: 0 places, 0 tiles missing, 0 pictures late
+ok   nearly black pictures: none
+LOOK words heard (a machine listening here): different: five -> 5; five thirty -> 530; p 22s -> p22s; seven -> 7; seven fifteen -> 715; ten -> 10
+
+What is said, and when
+ 0.06 to  2.84  Off at five? LA tonight, hour by hour.
+ 2.97 to  6.08  Five thirty, a free film with P-22's ghost.
+ 6.21 to  8.53  Seven, a play in a real mansion.
+ 8.66 to 10.93  Seven fifteen, pupusas and stand-up.
+11.06 to 12.97  And at ten, Bowie's birthday party.
+13.10 to 13.82  Search Pixie.
+
+Where each fact stands
+1. The Alluvials, Music Center | Tonight 5:30 PM, $0, all ages
+   https://www.eventbrite.com/e/the-music-center-presents-the-alluvials-registration-2004458186394
+   "free 38-minute microcinema screening | ghost of P-22 | all ages | "startDate":"2027-01-08T17:30:00-08:00" | "lowPrice":"0.0""  (looked at 2026-12-31 02:35 Dallas)
+2. real mansion, Beverly Hills | Tonight 7 PM, $70
+   https://www.eventbrite.com/e/the-heiress-at-greystone-mansion-tickets-2006345911631
+   "inside Greystone Mansion | The Heiress | ages 12+ | "startDate":"2027-01-08T19:00:00-08:00" | "lowPrice":"70.0""  (looked at 2026-12-31 02:35 Dallas)
+3. Jaragua comedy, Beverly Blvd | Tonight 7:15 PM, $12, 18+
+   https://www.eventbrite.com/e/pupusas-and-punchlines-latin-food-comedy-jan-8-early-show-tickets-2005224602766
+   "hot pupusas | Jaragua Restaurant | ages 18+ | "startDate":"2027-01-08T19:15:00-08:00" | "lowPrice":"12.0""  (looked at 2026-12-31 02:35 Dallas)
+4. Club Decades, Hollywood | Tonight 10 PM, $19, 18+
+   https://www.eventbrite.com/e/david-bowie-birthday-night-club-decades-tickets-1993657853307
+   "David Bowie Birthday Night | Boardner's by La Belle | "startDate":"2027-01-08T22:00:00-08:00" | "lowPrice":"18.91""  (looked at 2026-12-31 05:22 Dallas)
+
+Fresh reader (Gemini Flash, mute.jpg only):
+1. A chronological list of four things happening tonight in LA (a free Music Center screening at 5:30, a $70 play in a Beverly Hills mansion at 7:00, a $12 comedy show at 7:15, and a $19 David Bowie night at 10:00), pitching "PXI, a free app" at the end.
+2. Around 1–2s or 6s. At 1–2s, the overlapping flyers look cluttered and static with no visual hook. If I stayed, the blank map at 6s feels like it stalled. Static flyers never show the vibe.

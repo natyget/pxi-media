@@ -1,0 +1,50 @@
+2027-01-05/la-under-21   made 2026-12-31 17:22, drawn in 21 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 75 s, voice 1.00 x
+
+ok   age limits: stop 1 (18+), stop 2 (18+), stop 3 (18+) shown on screen
+ok   stop 1: day, time and price agree with the listing
+LOOK stop 2: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 3: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 4: no listing with this id in data/, so its facts rest on the proof alone
+ok   length 12.87 s (11 to 15)
+ok   loudness -14.1 LUFS (about -14)
+ok   true peak -2.2 dB (under -1.5)
+ok   voice over the sounds, line by line: [12.1, 8.7, 13.6, 11.7, 14.2, 16.1] dB
+ok   1080x1920, 30/1, 386 pictures, h264 9.5 Mbit/s, 15.2 MB
+ok   flashes: 0.0 % of the picture in the worst second, at 6.6 s (under 25)
+ok   first poster lies at 0.45 s (by 1.0)
+ok   longest time without anything new in the first five seconds: 0.73 s (4.27 to 5.00 s, aim 1.2)
+ok   stop 1: poster 67.3 % wide (66 to 80), words 112 px (100), facts 65 px (56), words stand 1.7 s
+LOOK stop 2: poster 79.6 % wide (66 to 80), words 130 px (100), facts 68 px (56), words stand 1.4 s
+ok   stop 3: poster 79.6 % wide (66 to 80), words 105 px (100), facts 68 px (56), words stand 1.8 s
+ok   stop 4: poster 66.1 % wide (66 to 80), words 108 px (100), facts 60 px (56), words stand 1.8 s
+ok   hook 131 px, end 136 px
+ok   words outside the free area: none
+ok   map: 2 places, 0 tiles missing, 0 pictures late
+ok   nearly black pictures: none
+LOOK words heard (a machine listening here): different: eighteen -> 18; five dollars -> $5; thirteen -> 13
+
+What is said, and when
+ 0.06 to  3.21  Still on winter break? All of these let you in at eighteen.
+ 3.34 to  5.44  A queer open mic, five dollars.
+ 5.57 to  7.12  A night with power tools.
+ 7.25 to  9.22  Hard techno in a warehouse.
+ 9.35 to 11.29  Thirteen bands in one day.
+11.42 to 12.22  Search Pixie.
+
+Where each fact stands
+1. queer open mic, Zebra Room | Wednesday 8 PM, $5, 18+
+   https://www.eventbrite.com/e/qt-open-mic-queer-and-trans-open-mic-tickets-1999978334035
+   "QT Open Mic: Queer and Trans Open Mic | $5 cover fee; you pay the manager | ages 18+ | "startDate":"2027-01-06T20:00:00-08:00""  (looked at 2026-12-31 02:35 Dallas)
+2. woodworking in Mid-City | Friday 6:30 PM, 18+
+   https://www.eventbrite.com/e/build-nite-key-rack-18-mid-city-tickets-2007738280243
+   "Build Nite: Key Rack (18+) - Mid City | band saw, and drill/driver | ages 18+ | "startDate":"2027-01-08T18:30:00-08:00""  (looked at 2026-12-31 02:35 Dallas)
+3. 1720 warehouse, downtown | Friday 9 PM, $15, 18+
+   https://www.eventbrite.com/e/wated-x-trinity-stan-christ-1720-warehouse-18-tickets-2005082399432
+   "STAN CHRIST @ 1720 Warehouse [18+] | 18 & over to enter | ages 18+ | "startDate":"2027-01-08T21:00:00-08:00" | "lowPrice":"14.72""  (looked at 2026-12-31 02:35 Dallas)
+4. alt music fest and tattoos | Saturday 4 PM, $25, all ages
+   https://www.eventbrite.com/e/new-new-fest-2027-tickets-2005942019579
+   "All Ages Alt Music Festival! 13 SoCal Bands / 2 Stages | Flash Tattoos | "startDate":"2027-01-09T16:00:00-08:00" | "lowPrice":"25.0""  (looked at 2026-12-31 02:35 Dallas)
+
+Fresh reader (Gemini Flash, mute.jpg only):
+1. A list of four 18+ events happening in Los Angeles this week (queer open mic, woodworking night, 1720 warehouse show, and an alt music/tattoo fest), pitching "PXI, a free app" at the end.
+2. Around 1–2s (or 7s if I stayed). On mute, the opening is just text over a dark map with static flyers piling up—no people, movement, or vibe—so it feels like an ad. If I stayed, the near-blank transition frame at 7s would lose me.
