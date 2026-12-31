@@ -1,0 +1,39 @@
+2027-01-01/la-weekend-0   made 2026-12-31 17:25, drawn in 19 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 77 s, voice 1.00 x
+
+ok   age limits: stop 1 (21+), stop 2 (21+) shown on screen
+ok   stop 1: day, time and price agree with the listing
+ok   stop 2: day, time and price agree with the listing
+ok   stop 3: day, time and price agree with the listing
+ok   length 12.83 s (11 to 15)
+ok   loudness -14.1 LUFS (about -14)
+ok   true peak -2.3 dB (under -1.5)
+ok   voice over the sounds, line by line: [19.4, 10.4, 9.7, 21.2] dB
+ok   1080x1920, 30/1, 385 pictures, h264 9.3 Mbit/s, 15.0 MB
+ok   flashes: 0.1 % of the picture in the worst second, at 6.4 s (under 25)
+ok   first poster lies at 0.45 s (by 1.0)
+ok   longest time without anything new in the first five seconds: 0.61 s (3.96 to 4.57 s, aim 1.2)
+ok   stop 1: poster 67.1 % wide (66 to 80), words 112 px (100), facts 68 px (56), words stand 1.4 s
+LOOK stop 2: poster 60.8 % wide (66 to 80), words 100 px (100), facts 56 px (56), words stand 2.9 s
+ok   stop 3: poster 70 % wide (66 to 80), words 123 px (100), facts 61 px (56), words stand 3.7 s
+ok   hook 129 px, end 136 px
+ok   words outside the free area: none
+ok   map: 14 places, 0 tiles missing, 0 pictures late
+ok   nearly black pictures: none
+ok   words heard (a machine listening here): all as written
+
+What is said, and when
+ 0.06 to  3.87  New Year's Eve was expensive. This weekend isn't.
+ 4.00 to  7.14  Saturday: disco downtown, no cover.
+ 7.27 to 11.12  Sunday there's a secret party, and anyone can DJ.
+11.24 to 12.40  Search Pixie.
+
+Where each fact stands
+1. R&B speakeasy, Chinatown | Friday 9 PM, $0, 21+
+   https://www.eventbrite.com/e/sweet-talk-rb-speakeasy-tickets-1992508386220
+   "inside a hidden Chinatown speakeasy | FREE ENTRY • NO COVER ALL NIGHT | ages 21+ | "startDate":"2027-01-01T21:00:00-08:00" | "lowPrice":"0.0""  (looked at 2026-12-31 00:35 Dallas)
+2. no-cover disco downtown | Saturday 9 PM, $0 with RSVP, 21+
+   https://ra.co/events/2607418
+   "Sat, 2 Jan 2027 | 21:00 - 02:00 | no cover. Just be a darling and RSVP | Cost $0 | Min. age 21+"  (looked at 2026-12-31 01:47 Dallas, by a person in a browser)
+3. secret spot, anyone can DJ | Sunday 2 PM, $0 with RSVP
+   https://posh.vip/e/helipad-society-99-vampyro
+   "RSVP and follow @helipadsociety ig channel for location | Open decks at 2pm | Sun, Jan 3, 2027 at 2:00 PM - 8:00 PM"  (looked at 2026-12-31 00:07 Dallas)
