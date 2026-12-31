@@ -1,0 +1,24 @@
+# Puts a new piece into a film that is already online: only the piece and the sound are sent, the rest is taken from the old film.
+# join.json: {"old": "<address of the old film>", "from": <first new picture>, "to": <first old picture after the piece>, "out": "<path in main>", "rate": "9M"}
+name: Join a film
+on:
+  push:
+    branches: [join]
+    paths: [join.json]
+permissions:
+  contents: write
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          (sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg) > apt.log 2>&1 || tail -5 apt.log
+          A=$(jq -r .from join.json); B=$(jq -r .to join.json); OUT=$(jq -r .out join.json); RATE=$(jq -r .rate join.json)
+          for f in seg.mp4 mix.m4a; do [ -f $f ] || cat $f.part* > $f; done
+          curl -fsSL "$(jq -r .old join.json)" -o old.mp4; ls -la old.mp4 seg.mp4 mix.m4a
+          ffmpeg -y -v error -i old.mp4 -i seg.mp4 -i mix.m4a -filter_complex "[0:v]trim=end_frame=$A,setpts=PTS-STARTPTS[a];[1:v]setpts=PTS-STARTPTS[b];[0:v]trim=start_frame=$B,setpts=PTS-STARTPTS[c];[a][b][c]concat=n=3:v=1:a=0[v]" -map "[v]" -map 2:a -r 30 -c:v libx264 -preset slow -b:v $RATE -maxrate 18M -bufsize 24M -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a copy -movflags +faststart new.mp4
+          ffprobe -v error -count_frames -show_entries stream=codec_name,width,height,nb_read_frames,duration -of csv=p=0 new.mp4; ls -la new.mp4; md5sum new.mp4
+          git clone -q --depth 1 --filter=blob:none --sparse "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" m
+          mkdir -p "m/$(dirname "$OUT")" && cp new.mp4 "m/$OUT" && cd m && git config user.name "PXI films" && git config user.email "actions@users.noreply.github.com" && git add --sparse "$OUT" && git commit -q -m "Film: $OUT" && git push -q origin HEAD:main && git log --oneline -1
