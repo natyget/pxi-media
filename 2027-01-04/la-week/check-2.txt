@@ -1,0 +1,51 @@
+2027-01-04/la-week   made 2026-12-31 17:20, drawn in 19 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 78 s, voice 1.00 x
+
+ok   age limits: stop 3 (21+) shown on screen
+LOOK stop 1: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 2: no listing with this id in data/, so its facts rest on the proof alone
+ok   stop 3: day, time and price agree with the listing
+ok   stop 4: day, time and price agree with the listing
+ok   length 12.80 s (11 to 15)
+ok   loudness -14.2 LUFS (about -14)
+ok   true peak -2.3 dB (under -1.5)
+ok   voice over the sounds, line by line: [13.2, 11.2, 9.5, 8.3, 10.2, 15.4] dB
+ok   1080x1920, 30/1, 384 pictures, h264 9.9 Mbit/s, 15.9 MB
+ok   flashes: 0.0 % of the picture in the worst second, at 11.2 s (under 25)
+ok   first poster lies at 0.45 s (by 1.0)
+ok   longest time without anything new in the first five seconds: 1.07 s (3.59 to 4.67 s, aim 1.2)
+ok   stop 1: poster 79.6 % wide (66 to 80), words 129 px (100), facts 68 px (56), words stand 1.9 s
+ok   stop 2: poster 79.6 % wide (66 to 80), words 116 px (100), facts 63 px (56), words stand 1.5 s
+LOOK stop 3: poster 79.6 % wide (66 to 80), words 136 px (100), facts 68 px (56), words stand 1.4 s
+ok   stop 4: poster 79.6 % wide (66 to 80), words 136 px (100), facts 59 px (56), words stand 2.5 s
+ok   hook 131 px, end 136 px
+ok   words outside the free area: none
+ok   map: 70 places, 0 tiles missing, 0 pictures late
+ok   nearly black pictures: none
+LOOK words heard (a machine listening here): different: hostela -> hostel a
+
+What is said, and when
+ 0.06 to  2.53  What's worth leaving the house for in LA this week?
+ 2.66 to  4.93  Learning mahjong in a boba bookshop.
+ 5.07 to  6.81  Stand-up in a beach hostel.
+ 6.94 to  8.52  A night market with techno.
+ 8.65 to 11.24  Jazz, with you all around the band.
+11.37 to 12.18  Search Pixie.
+
+Where each fact stands
+1. free mahjong, Pasadena | Monday 6:30 PM, $0
+   https://www.eventbrite.com/e/mahjong-monday-tickets-2007029776088
+   "open mahjong play. Hosted by a book and boba cafe | Hong Kong Style | Free RSVP is not required | "startDate":"2027-01-04T18:30:00-08:00" | "lowPrice":"0.0""  (looked at 2026-12-31 02:35 Dallas)
+2. hostel comedy, Santa Monica | Tuesday night, $0, all ages
+   https://www.eventbrite.com/e/jetlagged-comedy-show-hi-los-angeles-santa-monica-tickets-1993718267006
+   "FREE stand-up comedy show with secret lineup in Santa Monica | FREE ENTRY | all ages | "startDate":"2027-01-05T20:30:00-08:00" | "lowPrice":"0.0""  (looked at 2026-12-31 05:22 Dallas)
+3. techno night market | Wednesday 9 PM, $5 by 11, 21+
+   https://www.eventbrite.com/e/techno-night-market-tickets-2004636310167
+   "TECHNO NIGHT MARKET | Tattoos, Tooth Gems & Accessories | $5 before 11PM with RSVP | ages 21+ | "startDate":"2027-01-06T21:00:00-08:00""  (looked at 2026-12-31 02:35 Dallas)
+4. Jeff Parker in the round | Thursday 7 PM, $35, all ages
+   https://dice.fm/event/aav95d-jeff-parker-eta-ivtet-7th-jan-sid-the-cat-auditorium-south-pasadena-tickets
+   "Jeff Parker ETA IVtet | In The Round | Sid The Cat Auditorium is an all ages music venue | "startDate":"2027-01-07T19:00:00-08:00" | "lowPrice":"34.81""  (looked at 2026-12-31 02:35 Dallas)
+
+Fresh reader (blind A/B on mute.jpg + sheet.jpg; A = old opening, B = pile opening):
+1. What it's about: A weekly roundup of four Mon–Thu Los Angeles events (Pasadena mahjong, Santa Monica comedy, techno night market, Jeff Parker concert) pitching PXI, a free map app.
+2. Which opening: B. On mute, A zooms straight into one mahjong card at 0.6s and stalls there under the vague "worth leaving the house?" title until 2.8s—looking slow and single-event. B stacks four varied cards (concert, techno, comedy, mahjong) in 0.4s–2.0s, immediately signaling a lively city events guide.
+3. When I'd scroll away on B: Around 2.4s–3.6s or 4.8s. At 2.0s–2.8s the Mahjong card stalls without zooming or showing details, then lingers until 4.6s—if mahjong isn't my vibe, I'm gone. Also, 4.8s drops the headline to a near-empty map transition that feels like a stop.
