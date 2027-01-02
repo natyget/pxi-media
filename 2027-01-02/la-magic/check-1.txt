@@ -1,0 +1,28 @@
+2027-01-02/la-magic   made 2027-01-01 18:12, drawn in 18 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 80 s, voice 1.00 x
+
+ok   age limits: stop 1 (21+) shown on screen
+LOOK stop 1: no listing with this id in data/, so its facts rest on the proof alone
+ok   length 8.37 s (7.5 to 11)
+ok   loudness -14.1 LUFS (about -14)
+ok   true peak -2.3 dB (under -1.5)
+ok   voice over the sounds, line by line: [16.8, 18.7, 25.0] dB
+ok   1080x1920, 30/1, 251 pictures, h264 9.6 Mbit/s, 10.1 MB
+ok   flashes: 0.1 % of the picture in the worst second, at 6.5 s (under 25)
+ok   first poster lies at 0.45 s (by 1.0)
+LOOK longest time without anything new in the first five seconds: 1.91 s (0.45 to 2.36 s, aim 1.2)
+LOOK stop 1: poster 79.6 % wide (66 to 80), words 85 px (100), facts 65 px (56), words stand 3.6 s
+ok   hook 125 px, end 136 px
+ok   words outside the free area: none
+ok   map: 70 places, 0 tiles missing, 0 pictures late
+ok   nearly black pictures: none
+ok   words heard (a machine listening here): all as written
+
+What is said, and when
+ 0.06 to  2.48  You need a member to get into the Magic Castle.
+ 2.61 to  6.56  This magician has worked there. On Sundays, you just need a ticket.
+ 6.69 to  7.49  Search Pixie.
+
+Where each fact stands
+1. close-up magic, Hollywood Roosevelt | Sunday 6 PM, $32.64, 21+
+   https://www.eventbrite.com/e/magic-at-the-library-bar-tickets-1992796003491
+   "close-up magic with the renowned HUBB | Please note that this event is 21+"  (looked at 2027-01-01 18:10 Dallas)
