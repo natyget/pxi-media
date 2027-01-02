@@ -1,0 +1,46 @@
+2027-01-05/la-under-21   made 2027-01-01 22:04, drawn in 19 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 89 s, voice 1.00 x
+
+ok   age limits: stop 1 (18+), stop 2 (18+), stop 4 (18+) shown on screen
+ok   stop 1: day, time and price agree with the listing
+LOOK stop 2: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 3: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 4: no listing with this id in data/, so its facts rest on the proof alone
+ok   length 13.83 s (11 to 16.5)
+ok   loudness -14.1 LUFS (about -14)
+ok   true peak -2.2 dB (under -1.5)
+ok   voice over the sounds, line by line: [10.4, 9.1, 9.3, 8.2, 8.8, 13.7] dB
+ok   1080x1920, 30/1, 415 pictures, h264 9.6 Mbit/s, 16.6 MB
+ok   flashes: 0.1 % of the picture in the worst second, at 1.5 s (under 25)
+ok   first poster lies at 0.00 s (by 1.0)
+LOOK longest time without anything new in the first five seconds: 3.04 s (0.00 to 3.04 s, aim 1.2)
+ok   stop 1: poster 66.7 % wide (66 to 80), words 116 px (100), facts 65 px (56), words stand 2.0 s
+ok   stop 2: poster 79.6 % wide (66 to 80), words 120 px (100), facts 68 px (56), words stand 2.1 s
+ok   stop 3: poster 66.1 % wide (66 to 80), words 108 px (100), facts 60 px (56), words stand 2.3 s
+ok   stop 4: poster 79.6 % wide (66 to 80), words 136 px (100), facts 68 px (56), words stand 2.2 s
+LOOK hook 90 px, end 136 px
+ok   words outside the free area: none
+ok   map: 1 places, 0 tiles missing, 0 pictures late
+ok   nearly black pictures: none
+LOOK words heard (a machine listening here): different: twenty one -> 21; eighteen -> 18; five dollars -> $5; thirteen -> 13
+
+What is said, and when
+ 0.06 to  3.00  Under twenty-one in LA? These let you in at eighteen.
+ 3.08 to  5.52  Wednesday, a queer open mic, five dollars.
+ 5.60 to  7.76  Friday, hard techno in a warehouse.
+ 7.84 to 10.24  Saturday, thirteen bands in one day.
+10.32 to 12.44  Saturday night, reggaeton at Catch One.
+12.52 to 13.32  Search Pixie.
+
+Where each fact stands
+1. queer open mic East Hollywood | Wednesday 8 PM, $5, 18+
+   https://www.eventbrite.com/e/qt-open-mic-queer-and-trans-open-mic-tickets-1999978334035
+   "QT Open Mic: Queer and Trans Open Mic | $5 cover fee; you pay the manager | ages 18+ | "startDate":"2027-01-06T20:00:00-08:00""  (looked at 2027-01-02 04:00 UTC)
+2. hard techno in a warehouse | Friday 9 PM, $15, 18+
+   https://www.eventbrite.com/e/wated-x-trinity-stan-christ-1720-warehouse-18-tickets-2005082399432
+   "STAN CHRIST @ 1720 Warehouse [18+] | 18 & over to enter | ages 18+ | "startDate":"2027-01-08T21:00:00-08:00" | "lowPrice":"14.72""  (looked at 2027-01-02 04:00 UTC)
+3. 13 bands in one day | Saturday 4 PM, $25, all ages
+   https://www.eventbrite.com/e/new-new-fest-2027-tickets-2005942019579
+   "All Ages Alt Music Festival! 13 SoCal Bands / 2 Stages | Flash Tattoos | "startDate":"2027-01-09T16:00:00-08:00" | "lowPrice":"25.0""  (looked at 2027-01-02 04:00 UTC)
+4. reggaeton at Catch One | Saturday 10 PM, 18+
+   https://www.eventbrite.com/e/queremos-reggaeton-party-catch-one-la-18-tickets-2006468553456
+   "QUEREMOS REGGAETON PARTY @ CATCH ONE LA 18+ | ages 18+ | "startDate":"2027-01-09T22:00:00-08:00""  (looked at 2027-01-02 04:00 UTC)
