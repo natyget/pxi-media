@@ -1,4 +1,4 @@
-2027-01-08/la-tonight   made 2026-12-31 17:48, drawn in 20 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 87 s, voice 1.10 x
+2027-01-08/la-tonight   made 2027-01-01 19:07, drawn in 25 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 103 s, voice 1.10 x
 
 ok   age limits: stop 3 (18+) shown on screen
 LOOK stop 1: no listing with this id in data/, so its facts rest on the proof alone
@@ -41,6 +41,6 @@ Where each fact stands
 3. Jaragua comedy, Beverly Blvd | Tonight 7:15 PM, $12, 18+
    https://www.eventbrite.com/e/pupusas-and-punchlines-latin-food-comedy-jan-8-early-show-tickets-2005224602766
    "hot pupusas | Jaragua Restaurant | ages 18+ | "startDate":"2027-01-08T19:15:00-08:00" | "lowPrice":"12.0""  (looked at 2026-12-31 02:35 Dallas)
-4. Club Decades, Hollywood | Tonight 10 PM, $19, 18+
+4. Club Decades, Hollywood | Tonight 10 PM, $19
    https://www.eventbrite.com/e/david-bowie-birthday-night-club-decades-tickets-1993657853307
    "David Bowie Birthday Night | Boardner's by La Belle | "startDate":"2027-01-08T22:00:00-08:00" | "lowPrice":"18.91""  (looked at 2026-12-31 05:22 Dallas)

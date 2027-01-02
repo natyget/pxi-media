@@ -1,0 +1,39 @@
+2027-01-07/la-weekend   made 2027-01-01 19:05, drawn in 24 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 94 s, voice 1.00 x
+
+ok   age limits: stop 3 (21+) shown on screen
+LOOK stop 1: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 2: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 3: no listing with this id in data/, so its facts rest on the proof alone
+ok   length 11.90 s (11 to 15)
+ok   loudness -14.1 LUFS (about -14)
+ok   true peak -2.3 dB (under -1.5)
+ok   voice over the sounds, line by line: [12.6, 14.8, 12.2, 15.8] dB
+ok   1080x1920, 30/1, 357 pictures, h264 9.8 Mbit/s, 14.5 MB
+ok   flashes: 0.0 % of the picture in the worst second, at 11.9 s (under 25)
+ok   first poster lies at 0.00 s (by 1.0)
+ok   longest time without anything new in the first five seconds: 1.46 s (1.50 to 2.96 s, aim 1.2)
+LOOK stop 1: poster 79.6 % wide (66 to 80), words 107 px (100), facts 68 px (56), words stand 1.3 s
+ok   stop 2: poster 79.6 % wide (66 to 80), words 126 px (100), facts 68 px (56), words stand 2.9 s
+ok   stop 3: poster 79.6 % wide (66 to 80), words 124 px (100), facts 68 px (56), words stand 2.1 s
+ok   hook 112 px, end 136 px
+ok   words outside the free area: none
+ok   map: 0 places, 0 tiles missing, 0 pictures late
+ok   nearly black pictures: none
+ok   words heard (a machine listening here): all as written
+
+What is said, and when
+ 0.06 to  3.91  A mattress store is doing a sound bath this weekend. On the beds.
+ 4.81 to  7.88  Comedians playing Werewolf way too seriously.
+ 8.02 to 10.26  A tiki bar that allows lightsabers.
+10.39 to 11.28  Search Pixie.
+
+Where each fact stands
+1. showroom beds, Atwater Village | Sunday 7 PM, $35
+   https://www.eventbrite.com/e/new-year-sound-bath-at-mattress-central-in-los-angeles-ultimate-wellness-tickets-2004272233203
+   "sound bath experience on a mattress at Mattress Central | Atwater Village | "startDate":"2027-01-10T19:00:00-08:00" | "lowPrice":"34.92""  (looked at 2026-12-31 02:35 Dallas)
+2. live Werewolf, Pack Theater | Friday 7 PM, $7.18
+   https://www.eventbrite.com/e/dead-of-night-tickets-2006783207595
+   "Dead Of Night | overly-dramatic game of Werewolf | The Pack Theater | "startDate":"2027-01-08T19:00:00-08:00" | "lowPrice":"7.18""  (looked at 2026-12-31 02:35 Dallas)
+3. Star Wars tiki costume night | Sunday 5 PM, $0, 21+
+   https://www.eventbrite.com/e/nights-on-niamos-the-bamboo-room-tickets-2007743349405
+   "Star Wars Tiki crossover | Lightsabers and prop blasters are allowed | Your admission is free | All attendees MUST be 21+ | "startDate":"2027-01-10T17:00:00-08:00" | "lowPrice":"0.0""  (looked at 2026-12-31 05:22 Dallas)
