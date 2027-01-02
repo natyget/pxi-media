@@ -1,0 +1,53 @@
+2027-01-02/la-weekend   made 2027-01-01 21:58, drawn in 44 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 154 s, voice 1.00 x
+
+ok   age limits: stop 1 (21+), stop 2 (18+), stop 3 (21+) shown on screen
+LOOK stop 1: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 2: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 3: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 4: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 5: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 5: the poster is only 640 px wide and will look soft
+ok   length 22.33 s (18 to 23)
+ok   loudness -14.1 LUFS (about -14)
+ok   true peak -2.2 dB (under -1.5)
+LOOK voice over the sounds, line by line: [8.2, 7.7, 9.0, 8.1, 16.2, 8.2, 14.3] dB
+ok   1080x1920, 30/1, 670 pictures, h264 9.6 Mbit/s, 26.8 MB
+ok   flashes: 0.1 % of the picture in the worst second, at 9.5 s (under 25)
+ok   first poster lies at 0.00 s (by 1.0)
+ok   longest time without anything new in the first five seconds: 1.47 s (2.00 to 3.47 s, aim 1.2)
+LOOK stop 1: poster 70 % wide (66 to 80), words 74 px (100), facts 68 px (56), words stand 2.9 s
+LOOK stop 2: poster 61.1 % wide (66 to 80), words 100 px (100), facts 56 px (56), words stand 3.4 s
+LOOK stop 3: poster 79.6 % wide (66 to 80), words 72 px (100), facts 44 px (56), words stand 3.3 s
+LOOK stop 4: poster 79.6 % wide (66 to 80), words 76 px (100), facts 60 px (56), words stand 3.6 s
+ok   stop 5: poster 79.6 % wide (66 to 80), words 136 px (100), facts 68 px (56), words stand 3.4 s
+LOOK hook 96 px, end 136 px
+ok   words outside the free area: none
+ok   map: 70 places, 0 tiles missing, 0 pictures late
+ok   nearly black pictures: none
+LOOK words heard (a machine listening here): different: versus -> vs; ten -> 10; twenty tens -> 2010s; eighteen -> 18; six -> 6; seven -> 7; twenty nine dollars -> $29
+
+What is said, and when
+ 0.06 to  3.43  Things to do in LA this weekend, now that it finally stopped raining.
+ 3.51 to  6.88  Saturday, ABBA versus Fleetwood Mac on one dance floor.
+ 6.96 to 10.48  Saturday at ten, a twenty-tens party that lets you in at eighteen.
+10.56 to 13.95  Sunday afternoon, a free eighties party in the bar from La La Land.
+14.03 to 17.71  Sunday at six, a Magic Castle magician. No membership needed.
+17.79 to 21.03  And Sunday at seven, Nikki Glaser for twenty-nine dollars.
+21.11 to 21.77  Search Pixie.
+
+Where each fact stands
+1. ABBA vs Fleetwood Mac on one dance floor | Saturday 5 PM, $17, 21+
+   https://dice.fm/event/pgy27y-abba-vs-bee-gees-vs-fleetwood-mac-tribute-dance-2nd-jan-the-offbeat-los-angeles-tickets
+   "ABBA vs. Bee Gees vs. Fleetwood Mac Tribute Dance | Sat Jan 2, 5 PM | $17 | 21+ | The Offbeat"  (looked at 2027-01-01 18:45 Pacific)
+2. 2010s party you get in at 18 | Saturday 10 PM, 18+, Catch One
+   https://posh.vip/e/2010s-party-18-1
+   "2010s Party 18+ | Sat Jan 2, 10 PM | Catch One"  (looked at 2027-01-01 18:45 Pacific)
+3. free 80s party in the bar from La La Land | Sunday 3 PM, limited free tickets, 21+, Hermosa Beach
+   https://www.eventbrite.com/e/m-80s-80s-party-sunday-funday-show-limited-free-tickets-tickets-2004632781613
+   "M-80s 80s Party Sunday Funday Show | limited free tickets | 21 and over | The Lighthouse Cafe Hermosa Beach"  (looked at 2027-01-01 18:45 Pacific)
+4. Magic Castle magician no membership needed | Sunday 6 PM, $32.64, Hollywood Roosevelt
+   https://www.eventbrite.com/e/magic-at-the-library-bar-tickets-1992796003491
+   "Magic at the Library Bar | Magic Castle magician | Sun Jan 3, 6 PM | $32.64 | The Hollywood Roosevelt"  (looked at 2027-01-01 18:45 Pacific)
+5. Nikki Glaser for $29 | Sunday 7 PM, Hollywood Improv
+   https://improv.com/hollywood/calendar/
+   "Nikki Glaser | Sun Jan 3, 7 PM | The Main Room | from $29.34 | Hollywood Improv"  (looked at 2027-01-01 18:45 Pacific)
