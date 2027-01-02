@@ -1,0 +1,53 @@
+2027-01-04/la-week   made 2027-01-01 22:01, drawn in 40 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 118 s, voice 1.00 x
+
+LOOK hook: voice and screen say the same sentence
+ok   age limits: stop 2 (21+) shown on screen
+LOOK stop 1: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 2: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 3: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 4: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 5: no listing with this id in data/, so its facts rest on the proof alone
+ok   length 16.37 s (11 to 16.5)
+ok   loudness -14.1 LUFS (about -14)
+ok   true peak -2.3 dB (under -1.5)
+LOOK voice over the sounds, line by line: [10.4, 7.9, 12.3, 6.0, 9.6, 11.4, 13.8] dB
+ok   1080x1920, 30/1, 491 pictures, h264 9.8 Mbit/s, 20.0 MB
+ok   flashes: 0.9 % of the picture in the worst second, at 0.2 s (under 25)
+ok   first poster lies at 0.00 s (by 1.0)
+ok   longest time without anything new in the first five seconds: 1.16 s (2.67 to 3.83 s, aim 1.2)
+LOOK stop 1: poster 79.6 % wide (66 to 80), words 93 px (100), facts 68 px (56), words stand 2.0 s
+LOOK stop 2: poster 70 % wide (66 to 80), words 78 px (100), facts 57 px (56), words stand 2.7 s
+ok   stop 3: poster 70 % wide (66 to 80), words 124 px (100), facts 58 px (56), words stand 2.3 s
+LOOK stop 4: poster 69.9 % wide (66 to 80), words 94 px (100), facts 68 px (56), words stand 2.4 s
+LOOK stop 5: poster 79.6 % wide (66 to 80), words 77 px (100), facts 68 px (56), words stand 3.0 s
+ok   hook 121 px, end 136 px
+ok   words outside the free area: none
+ok   map: 42 places, 0 tiles missing, 0 pictures late
+ok   nearly black pictures: none
+LOOK words heard (a machine listening here): different: boba -> bobo; eightieth -> 80th
+
+What is said, and when
+ 0.06 to  1.67  Things to do in LA this week.
+ 1.74 to  4.16  Monday, free mahjong in a boba bookshop.
+ 4.23 to  7.02  Wednesday, line dancing on a Hollywood rooftop.
+ 7.09 to  9.43  Friday, Bowie's eightieth birthday party.
+ 9.50 to 11.98  Saturday, a free night market in North Hollywood.
+12.05 to 14.99  Sunday, a sound bath on the beds of a mattress store.
+15.06 to 15.87  Search Pixie.
+
+Where each fact stands
+1. free mahjong in a boba bookshop | Monday 6:30 PM, free, Pasadena
+   https://www.eventbrite.com/e/mahjong-monday-tickets-2007029776088
+   "open mahjong play. Hosted by a book and boba cafe | Hong Kong Style | Free RSVP is not required | "startDate":"2027-01-04T18:30:00-08:00" | "lowPrice":"0.0""  (looked at 2027-01-02 00:50 UTC)
+2. line dancing on a Hollywood rooftop | Wednesday 7 PM, $13.39, 21+
+   https://dice.fm/event/6adbe35d79b9350001d00418
+   "Wednesday Night Line Dancing at Desert 5 Spot | "startDate":"2027-01-06T19:00:00-08:00" | "lowPrice":"13.39" | 21+"  (looked at 2027-01-02 03:58 UTC)
+3. Bowie's 80th birthday party | Friday 10 PM, $19, Hollywood
+   https://www.eventbrite.com/e/david-bowie-birthday-night-club-decades-tickets-1993657853307
+   "David Bowie Birthday Night | Boardner's by La Belle | "startDate":"2027-01-08T22:00:00-08:00" | "lowPrice":"18.91""  (looked at 2027-01-02 00:50 UTC)
+4. free night market in North Hollywood | Saturday 5 PM, free
+   https://www.eventbrite.com/e/los-feliz-night-market-north-hollywood-tickets-2003906720946
+   "Los Feliz Night Market in North Hollywood | Free entry and FREE PARKING | "startDate":"2027-01-09T17:00:00-08:00" | "lowPrice":"0.0""  (looked at 2027-01-01 18:13 Dallas)
+5. sound bath on the beds of a mattress store | Sunday 7 PM, $35, Atwater Village
+   https://www.eventbrite.com/e/new-year-sound-bath-at-mattress-central-in-los-angeles-ultimate-wellness-tickets-2004272233203
+   "sound bath experience on a mattress at Mattress Central | Atwater Village | "startDate":"2027-01-10T19:00:00-08:00" | "lowPrice":"34.92""  (looked at 2027-01-01 18:13 Dallas)
