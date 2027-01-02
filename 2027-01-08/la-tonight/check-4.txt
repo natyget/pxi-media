@@ -1,0 +1,47 @@
+2027-01-08/la-tonight   made 2027-01-01 22:12, drawn in 24 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 88 s, voice 1.00 x
+
+LOOK hook: voice and screen say the same sentence
+ok   age limits: stop 3 (18+) shown on screen
+LOOK stop 1: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 2: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 3: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 4: no listing with this id in data/, so its facts rest on the proof alone
+ok   length 13.73 s (11 to 16.5)
+ok   loudness -14.1 LUFS (about -14)
+ok   true peak -2.2 dB (under -1.5)
+LOOK voice over the sounds, line by line: [11.4, 6.1, 8.9, 8.0, 9.1, 15.4] dB
+ok   1080x1920, 30/1, 412 pictures, h264 9.6 Mbit/s, 16.5 MB
+ok   flashes: 0.0 % of the picture in the worst second, at 13.7 s (under 25)
+ok   first poster lies at 0.00 s (by 1.0)
+LOOK longest time without anything new in the first five seconds: 2.17 s (2.50 to 4.67 s, aim 1.2)
+ok   stop 1: poster 79.6 % wide (66 to 80), words 136 px (100), facts 67 px (56), words stand 3.0 s
+ok   stop 2: poster 79.6 % wide (66 to 80), words 125 px (100), facts 68 px (56), words stand 2.5 s
+ok   stop 3: poster 79.6 % wide (66 to 80), words 134 px (100), facts 68 px (56), words stand 2.4 s
+ok   stop 4: poster 70 % wide (66 to 80), words 124 px (100), facts 68 px (56), words stand 2.2 s
+ok   hook 136 px, end 136 px
+ok   words outside the free area: none
+ok   map: 0 places, 0 tiles missing, 0 pictures late
+ok   nearly black pictures: none
+LOOK words heard (a machine listening here): different: five thirty -> 530; seven -> ceph 7; seven fifteen pupusas -> 715 bubusas; ten -> 10
+
+What is said, and when
+ 0.06 to  1.50  Things to do in LA tonight.
+ 1.57 to  4.99  Five thirty, a free film with P-22's ghost.
+ 5.07 to  7.60  Seven, a play in a real mansion.
+ 7.68 to 10.18  Seven fifteen, pupusas and stand-up.
+10.26 to 12.35  And at ten, Bowie's birthday party.
+12.43 to 13.21  Search Pixie.
+
+Where each fact stands
+1. free film with P-22's ghost | 5:30 PM, free, downtown
+   https://www.eventbrite.com/e/the-music-center-presents-the-alluvials-registration-2004458186394
+   "free 38-minute microcinema screening | ghost of P-22 | all ages | "startDate":"2027-01-08T17:30:00-08:00" | "lowPrice":"0.0""  (looked at 2026-12-31 02:35 Dallas)
+2. a play in a real mansion | 7 PM, $70, Beverly Hills
+   https://www.eventbrite.com/e/the-heiress-at-greystone-mansion-tickets-2006345911631
+   "inside Greystone Mansion | The Heiress | ages 12+ | "startDate":"2027-01-08T19:00:00-08:00" | "lowPrice":"70.0""  (looked at 2026-12-31 02:35 Dallas)
+3. pupusas and stand-up | 7:15 PM, $19.50, 18+
+   https://www.eventbrite.com/e/pupusas-and-punchlines-latin-food-comedy-jan-8-early-show-tickets-2005224602766
+   "hot pupusas | Jaragua Restaurant | ages 18+ | "startDate":"2027-01-08T19:15:00-08:00" | "lowPrice":"19.5""  (looked at 2027-01-02 04:11 UTC)
+4. Bowie's birthday party | 10 PM, $19, Hollywood
+   https://www.eventbrite.com/e/david-bowie-birthday-night-club-decades-tickets-1993657853307
+   "David Bowie Birthday Night | Boardner's by La Belle | "startDate":"2027-01-08T22:00:00-08:00" | "lowPrice":"18.91""  (looked at 2026-12-31 05:22 Dallas)

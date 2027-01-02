@@ -1,0 +1,47 @@
+2027-01-07/la-weekend   made 2027-01-01 22:07, drawn in 20 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 93 s, voice 1.00 x
+
+LOOK hook: voice and screen say the same sentence
+ok   age limits: stop 4 (21+) shown on screen
+LOOK stop 1: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 2: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 3: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 4: no listing with this id in data/, so its facts rest on the proof alone
+ok   length 14.57 s (11 to 16.5)
+ok   loudness -14.0 LUFS (about -14)
+ok   true peak -2.2 dB (under -1.5)
+LOOK voice over the sounds, line by line: [10.4, 7.8, 9.6, 11.0, 11.6, 13.4] dB
+ok   1080x1920, 30/1, 437 pictures, h264 9.8 Mbit/s, 17.9 MB
+ok   flashes: 0.1 % of the picture in the worst second, at 4.1 s (under 25)
+ok   first poster lies at 0.00 s (by 1.0)
+LOOK longest time without anything new in the first five seconds: 2.06 s (2.70 to 4.76 s, aim 1.2)
+ok   stop 1: poster 79.6 % wide (66 to 80), words 114 px (100), facts 62 px (56), words stand 2.9 s
+LOOK stop 2: poster 69.9 % wide (66 to 80), words 94 px (100), facts 68 px (56), words stand 2.4 s
+LOOK stop 3: poster 79.6 % wide (66 to 80), words 77 px (100), facts 68 px (56), words stand 2.9 s
+ok   stop 4: poster 79.6 % wide (66 to 80), words 103 px (100), facts 68 px (56), words stand 2.4 s
+LOOK hook 96 px, end 136 px
+ok   words outside the free area: none
+ok   map: 0 places, 0 tiles missing, 0 pictures late
+ok   nearly black pictures: none
+ok   words heard (a machine listening here): all as written
+
+What is said, and when
+ 0.06 to  1.69  Things to do in LA this weekend.
+ 1.77 to  5.08  Friday, comedians playing Werewolf way too seriously.
+ 5.16 to  7.64  Saturday, a free night market in North Hollywood.
+ 7.72 to 10.66  Sunday, a sound bath on the beds of a mattress store.
+10.74 to 13.07  And a tiki bar that lets you bring a lightsaber.
+13.15 to 14.04  Search Pixie.
+
+Where each fact stands
+1. comedians play Werewolf | Friday 7 PM, $7.18, Los Feliz
+   https://www.eventbrite.com/e/dead-of-night-tickets-2006783207595
+   "Dead Of Night | overly-dramatic game of Werewolf | The Pack Theater | "startDate":"2027-01-08T19:00:00-08:00" | "lowPrice":"7.18""  (looked at 2027-01-02 04:00 UTC)
+2. free night market in North Hollywood | Saturday 5 PM, free
+   https://www.eventbrite.com/e/los-feliz-night-market-north-hollywood-tickets-2003906720946
+   "Los Feliz Night Market in North Hollywood | Free entry and FREE PARKING | "startDate":"2027-01-09T17:00:00-08:00" | "lowPrice":"0.0""  (looked at 2027-01-02 04:00 UTC)
+3. sound bath on the beds of a mattress store | Sunday 7 PM, $35, Atwater Village
+   https://www.eventbrite.com/e/new-year-sound-bath-at-mattress-central-in-los-angeles-ultimate-wellness-tickets-2004272233203
+   "sound bath experience on a mattress at Mattress Central | Atwater Village | "startDate":"2027-01-10T19:00:00-08:00" | "lowPrice":"34.92""  (looked at 2027-01-02 04:00 UTC)
+4. a tiki bar, bring a lightsaber | Sunday 5 PM, free, 21+
+   https://www.eventbrite.com/e/nights-on-niamos-the-bamboo-room-tickets-2007743349405
+   "Star Wars Tiki crossover | Lightsabers and prop blasters are allowed | Your admission is free | All attendees MUST be 21+ | "startDate":"2027-01-10T17:00:00-08:00" | "lowPrice":"0.0""  (looked at 2027-01-02 04:00 UTC)

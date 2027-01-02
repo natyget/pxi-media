@@ -1,0 +1,40 @@
+2027-01-06/la-bowie-80   made 2027-01-01 22:05, drawn in 18 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 83 s, voice 1.00 x
+
+ok   age limits: stop 1 (21+) shown on screen
+LOOK stop 1: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 2: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 3: no listing with this id in data/, so its facts rest on the proof alone
+ok   length 12.90 s (11 to 16.5)
+ok   loudness -14.0 LUFS (about -14)
+ok   true peak -2.1 dB (under -1.5)
+ok   voice over the sounds, line by line: [10.2, 10.4, 8.6, 10.1, 14.5] dB
+ok   1080x1920, 30/1, 387 pictures, h264 9.9 Mbit/s, 15.9 MB
+ok   flashes: 0.0 % of the picture in the worst second, at 12.9 s (under 25)
+ok   first poster lies at 0.00 s (by 1.0)
+LOOK longest time without anything new in the first five seconds: 1.50 s (3.50 to 5.00 s, aim 1.2)
+ok   stop 1: poster 70 % wide (66 to 80), words 119 px (100), facts 62 px (56), words stand 2.6 s
+ok   stop 2: poster 79.6 % wide (66 to 80), words 136 px (100), facts 60 px (56), words stand 1.9 s
+LOOK stop 3: poster 79.6 % wide (66 to 80), words 97 px (100), facts 68 px (56), words stand 4.0 s
+LOOK hook 81 px, end 136 px
+ok   words outside the free area: none
+ok   map: 70 places, 0 tiles missing, 0 pictures late
+ok   nearly black pictures: none
+LOOK words heard (a machine listening here): different: eighty -> 80
+
+What is said, and when
+ 0.06 to  2.49  David Bowie would be eighty this Friday.
+ 2.57 to  5.55  In Chinatown, a makeup artist turns you into him.
+ 5.63 to  7.60  At this rink, you skate to him.
+ 7.68 to 11.51  And in Los Feliz, there's two hours of rare Bowie film.
+11.59 to 12.40  Search Pixie.
+
+Where each fact stands
+1. get his makeup in Chinatown | Friday 9:30 PM, $12.51, 21+
+   https://www.eventbrite.com/e/bowie-nite-underground-bowie-bday-fri-jan-8-djs-bowie-make-up-artist-tickets-2006597569346
+   "Bowie inspired makeup offered by Miho | 930 PM-2AM / 21+ | "startDate":"2027-01-08T21:30:00-08:00""  (looked at 2027-01-01 18:27 Dallas)
+2. skate to him in Glendale | Saturday 8 PM, $23, all ages
+   https://www.eventbrite.com/e/bowie-skate-night-8pm-11pm-all-ages-admission-only-tickets-2006454719077
+   "Bowie Night at Moonlight Rollerway | All Ages Welcome | "startDate":"2027-01-09T20:00:00-08:00""  (looked at 2027-01-01 18:27 Dallas)
+3. 2 hours of rare film in Los Feliz | Saturday 7 PM, $14.64
+   https://www.eventbrite.com/e/exp-tv-presents-the-david-bowie-mix-tape-an-evening-of-rare-film-video-tickets-2007054275366
+   "THE DAVID BOWIE MIX TAPE | rare film and video | "startDate":"2027-01-09T19:00:00-08:00""  (looked at 2027-01-01 18:27 Dallas)
