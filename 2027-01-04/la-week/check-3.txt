@@ -1,0 +1,46 @@
+2027-01-04/la-week   made 2027-01-01 18:57, drawn in 131 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 271 s, voice 1.00 x
+
+ok   age limits: stop 3 (21+) shown on screen
+LOOK stop 1: no listing with this id in data/, so its facts rest on the proof alone
+LOOK stop 2: no listing with this id in data/, so its facts rest on the proof alone
+ok   stop 3: day, time and price agree with the listing
+ok   stop 4: day, time and price agree with the listing
+ok   length 14.97 s (11 to 15)
+ok   loudness -14.1 LUFS (about -14)
+ok   true peak -2.2 dB (under -1.5)
+ok   voice over the sounds, line by line: [11.2, 10.5, 10.4, 8.3, 10.7, 15.7] dB
+ok   1080x1920, 30/1, 449 pictures, h264 9.9 Mbit/s, 18.5 MB
+ok   flashes: 0.0 % of the picture in the worst second, at 13.4 s (under 25)
+ok   first poster lies at 0.00 s (by 1.0)
+ok   longest time without anything new in the first five seconds: 1.00 s (4.00 to 5.00 s, aim 1.2)
+ok   stop 1: poster 79.6 % wide (66 to 80), words 129 px (100), facts 68 px (56), words stand 2.0 s
+ok   stop 2: poster 79.6 % wide (66 to 80), words 116 px (100), facts 63 px (56), words stand 1.9 s
+ok   stop 3: poster 79.6 % wide (66 to 80), words 136 px (100), facts 68 px (56), words stand 2.1 s
+ok   stop 4: poster 79.6 % wide (66 to 80), words 136 px (100), facts 59 px (56), words stand 3.1 s
+ok   hook 113 px, end 136 px
+ok   words outside the free area: none
+ok   map: 76 places, 0 tiles missing, 0 pictures late
+ok   nearly black pictures: none
+ok   words heard (a machine listening here): all as written
+
+What is said, and when
+ 0.06 to  3.00  LA is dead on weeknights? Not this week.
+ 3.07 to  5.46  Monday, free mahjong in a boba bookshop.
+ 5.53 to  7.69  Tuesday, stand-up in a beach hostel.
+ 7.76 to 10.16  Wednesday, a night market with techno.
+10.23 to 13.51  Thursday, jazz, and you sit all around the band.
+13.58 to 14.39  Search Pixie.
+
+Where each fact stands
+1. free mahjong, Pasadena | Monday 6:30 PM, $0
+   https://www.eventbrite.com/e/mahjong-monday-tickets-2007029776088
+   "open mahjong play. Hosted by a book and boba cafe | Hong Kong Style | Free RSVP is not required | "startDate":"2027-01-04T18:30:00-08:00" | "lowPrice":"0.0""  (looked at 2026-12-31 02:35 Dallas)
+2. hostel comedy, Santa Monica | Tuesday night, $0, all ages
+   https://www.eventbrite.com/e/jetlagged-comedy-show-hi-los-angeles-santa-monica-tickets-1993718267006
+   "FREE stand-up comedy show with secret lineup in Santa Monica | FREE ENTRY | all ages | "startDate":"2027-01-05T20:30:00-08:00" | "lowPrice":"0.0""  (looked at 2026-12-31 05:22 Dallas)
+3. techno night market | Wednesday 9 PM, $5 by 11, 21+
+   https://www.eventbrite.com/e/techno-night-market-tickets-2004636310167
+   "TECHNO NIGHT MARKET | Tattoos, Tooth Gems & Accessories | $5 before 11PM with RSVP | ages 21+ | "startDate":"2027-01-06T21:00:00-08:00""  (looked at 2026-12-31 02:35 Dallas)
+4. Jeff Parker in the round | Thursday 7 PM, $35, all ages
+   https://dice.fm/event/aav95d-jeff-parker-eta-ivtet-7th-jan-sid-the-cat-auditorium-south-pasadena-tickets
+   "Jeff Parker ETA IVtet | In The Round | Sid The Cat Auditorium is an all ages music venue | "startDate":"2027-01-07T19:00:00-08:00" | "lowPrice":"34.81""  (looked at 2026-12-31 02:35 Dallas)
