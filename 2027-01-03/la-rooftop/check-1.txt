@@ -1,0 +1,28 @@
+2027-01-03/la-rooftop   made 2027-01-01 18:14, drawn in 11 s on ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11), all in 53 s, voice 1.00 x
+
+ok   age limits: none in proof or listings
+LOOK stop 1: no listing with this id in data/, so its facts rest on the proof alone
+FAIL length 7.07 s (7.5 to 11)
+ok   loudness -14.1 LUFS (about -14)
+ok   true peak -2.3 dB (under -1.5)
+ok   voice over the sounds, line by line: [19.5, 16.3, 32.4] dB
+ok   1080x1920, 30/1, 212 pictures, h264 10.0 Mbit/s, 8.8 MB
+ok   flashes: 0.1 % of the picture in the worst second, at 5.2 s (under 25)
+ok   first poster lies at 0.45 s (by 1.0)
+LOOK longest time without anything new in the first five seconds: 2.06 s (0.45 to 2.51 s, aim 1.2)
+LOOK stop 1: poster 70 % wide (66 to 80), words 88 px (100), facts 57 px (56), words stand 2.2 s
+LOOK hook 78 px, end 136 px
+ok   words outside the free area: none
+ok   map: 70 places, 0 tiles missing, 0 pictures late
+ok   nearly black pictures: none
+ok   words heard (a machine listening here): all as written
+
+What is said, and when
+ 0.06 to  2.63  There's a country bar on a rooftop in Hollywood.
+ 2.76 to  5.25  On Wednesdays, they teach you how to line dance.
+ 5.38 to  6.19  Search Pixie.
+
+Where each fact stands
+1. line dancing lessons Desert 5 Spot | Wednesday 7 PM, $13.39, 21+
+   https://dice.fm/event/6adbe35d79b9350001d00418
+   "a night of Line Dancing with country legends"  (looked at 2027-01-01 18:13 Dallas)
